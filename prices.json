@@ -1,113 +1,113 @@
 {
- "updated": "2026-12-02T09:11:15Z",
+ "updated": "2026-12-03T11:48:54Z",
  "house": {
   "id": 113,
   "name": "Horde Auction House \u00b7 PvP",
-  "captured_at": "2026-12-02T09:04:40Z",
+  "captured_at": "2026-12-03T11:04:37Z",
   "source": "Blizzard Game Data API"
  },
  "items": {
   "16204": {
    "name": "Illusion Dust",
-   "min": 1443,
-   "avg": 1444,
-   "units": 7482
+   "min": 1345,
+   "avg": 1355,
+   "units": 5084
   },
   "16203": {
    "name": "Greater Eternal Essence",
-   "min": 36779,
-   "avg": 36779,
-   "units": 629
+   "min": 39344,
+   "avg": 39532,
+   "units": 660
   },
   "16202": {
    "name": "Lesser Eternal Essence",
-   "min": 12899,
-   "avg": 12899,
-   "units": 671
+   "min": 14098,
+   "avg": 14098,
+   "units": 1073
   },
   "14344": {
    "name": "Large Brilliant Shard",
-   "min": 30889,
-   "avg": 30899,
-   "units": 993
+   "min": 29752,
+   "avg": 29753,
+   "units": 1510
   },
   "11178": {
    "name": "Large Radiant Shard",
-   "min": 25055,
-   "avg": 25063,
-   "units": 983
+   "min": 23911,
+   "avg": 23911,
+   "units": 734
   },
   "11176": {
    "name": "Dream Dust",
-   "min": 1723,
-   "avg": 1723,
-   "units": 4794
+   "min": 1670,
+   "avg": 1787,
+   "units": 4515
   },
   "11175": {
    "name": "Greater Nether Essence",
-   "min": 15800,
-   "avg": 16126,
-   "units": 696
+   "min": 15579,
+   "avg": 15579,
+   "units": 554
   },
   "8153": {
    "name": "Wildvine",
-   "min": 45,
-   "avg": 45,
-   "units": 6776
+   "min": 49,
+   "avg": 51,
+   "units": 3244
   },
   "7078": {
    "name": "Essence of Fire",
-   "min": 15400,
-   "avg": 15413,
-   "units": 202
+   "min": 13049,
+   "avg": 13912,
+   "units": 656
   },
   "7082": {
    "name": "Essence of Air",
-   "min": 20000,
-   "avg": 20986,
-   "units": 431
+   "min": 19000,
+   "avg": 19000,
+   "units": 287
   },
   "249410": {
    "name": "Sulfuric Acid",
-   "min": 2566,
-   "avg": 2566,
-   "units": 1308
+   "min": 1690,
+   "avg": 1690,
+   "units": 1432
   },
   "249430": {
    "name": "Magenta Dye",
-   "min": 4895,
-   "avg": 4895,
-   "units": 808
+   "min": 2730,
+   "avg": 2755,
+   "units": 436
   },
   "12811": {
    "name": "Righteous Orb",
-   "min": 89000,
-   "avg": 89273,
-   "units": 71
+   "min": 89469,
+   "avg": 89588,
+   "units": 124
   },
   "11754": {
    "name": "Black Diamond",
-   "min": 10,
-   "avg": 13,
-   "units": 1820
+   "min": 5,
+   "avg": 11,
+   "units": 4788
   },
   "18335": {
    "name": "Pristine Black Diamond",
-   "min": 62091,
-   "avg": 64998,
-   "units": 139
+   "min": 75000,
+   "avg": 78823,
+   "units": 309
   },
   "11737": {
    "name": "Libram of Voracity",
-   "min": 359999,
-   "avg": 360000,
-   "units": 53
+   "min": 349900,
+   "avg": 349968,
+   "units": 28
   },
   "18332": {
    "name": "Libram of Rapidity",
-   "min": 18996,
-   "avg": 21645,
-   "units": 130
+   "min": 67574,
+   "avg": 67618,
+   "units": 100
   },
   "11563": {
    "name": "Crystal Force",
