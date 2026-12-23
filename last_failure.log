@@ -1,0 +1,8 @@
+HTTP 403 from https://us.api.blizzard.com/data/wow/ruleset/1/auctions/113/commodities: <html>
+<head><title>403 Forbidden</title></head>
+<body>
+<center><h1>403 Forbidden</h1></center>
+</body>
+</html>
+
+FAILED: could not download auctions for house 113 (see errors above)
